@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inicio</title>
+    <title>Ayuda</title> <!-- Titulo -->
     <link rel="stylesheet" href="../estilos/estilo.css">
 </head>
 <body>
@@ -11,67 +11,60 @@
         <h1>Simplemente una página web.</h1>
     </header>
 
-    <nav>
+    <nav> <!-- Enlaces -->
         <ul>
             <li><a href="../index.html"><h3>Inicio</h3></a></li>
             <li><a href="ayuda.html"><h3>Ayuda</h3></a></li>
             <li><a href="colaboradores.html"><h3>Colaboradores</h3></a></li>
         </ul>
     </nav>
-    <section class="seccion_simple">
-        <p>Sección creada el <time datetime="2026-11-26">26/11/26</time></p>
-        <h2>Cuidado con main y master:</h2>
+    <!-- Secciones -->
+    <section class="seccion_simple"> <!--FIJADO: NO MOVER DE SITIO -->
+        <p>Sección creada el <time datetime="2026-12-02">02/12/26</time></p>
+        <h2 id="fijado">INSTRUCCIONES:</h2>
         <ol>
-            <li>La rama principal en Github es main, si al crear tu fork y hacer init sale que estás en la rama master, cambiale el nombre a main con <code>git branch -m main</code></li>
+            <li>Tener git.</li>
+            <li>Tener tu nombre y correo de git configurado.</li>
+            <li>Tener cuenta de GitHub (toda la clase la tiene, verdad?)</li>
+            <li>Crea un fork de este repositorio.</li>
+            <li>Clona tu fork en el directorio que quieras guardarlo. <code>git clone (url del fork)"</code></li>
+            <li>Haz los añadidos y cambios que quieras. No te olvides de hacer un commit en cada uno.</li>
+            <li>Sube los cambios a GitHub con <code>git push -u origin main</code> (el -u es para configurarlo, se pone solo la primera vez que se use)</li>
+            <li>En GitHub, creas un pull request. Lo envías, me llegará a mí y cuando pueda te lo acepto.</li>
         </ol>
     </section>
-    <section class="seccion_simple">
-        <p>Sección creada el <time datetime="2026-11-26">26/11/26</time></p>
-        <h2>Trabajando en otras ramas:</h2>
-        <ol>
-            <li>Si lo prefieres, haz los cambios en otra rama mediante <code>git switch -c TU_NUEVA_RAMA</code> para crear una nueva rama y cambiar a ella en un solo paso.</li>
-            <li>Una vez terminados los cambios, vuelve a la rama main: <code>git switch main</code> y usa el <code>git merge TU_NUEVA_RAMA</code>. Habrás fusionado
-            los cambios de TU_NUEVA_RAMA con la rama main.</li>
-        </ol>
-    </section>
-    <section class="seccion_simple">
-        <p>Sección creada el <time datetime="2026-11-25">25/11/26</time></p>
-        <p id="actualizacion">Actualizado el <time datetime="2026-11-26">26/11/26</time></p>
-        <h2 class="titulo">¿Cómo puedo aportar?</h2>
-        <ol>
-            <li>Crea una carpeta donde quieras guardar los archivos de esta página.</li>
-            <li>Copia el enlace del repositorio: <a href="https://github.com/pavel77gs/simplemente-una-pagina-web.git">https://github.com/pavel77gs/simplemente-una-pagina-web.git</a></li>
-            <li>Con <code>git clone</code> copia este repositorio.</li>
-            <li>Haz los cambios que quieras, no te olvides de documentar cada uno mediante commits.</li>
-            <li>Una vez hechos tus cambios, súbelo con <code>git push origin main</code> (para la rama principal)</li>
-            <li>Si te da error, es porque no eres colaborador/a. Tendrás que pasarme tu nombre de usuario para añadirte y darte permisos de escritura.</li>
-            <li>Te llegará la invitación para colaborar a tu correo, abrelo y acepta</li>
-            <li>Disfruta de la página :)</li>
-            <li>Para seguir añadiendo cambios, asegúrate de actualizar el repositorio en tu disco local: <code>git pull</code></li>
-        </ol>
-        <h4>O si prefieres hacer los cambios en un fork en vez de volverte un colaborador directo del repositorio principal...</h4>
-        <ol>
-            <li>Crea un fork del repositorio en github (ponle el nombre que quieras).</li>
-            <li>Crea un directorio donde quieras guardar los archivos del fork.</li>
-            <li>Clona el fork de la misma forma que se clona el repositorio original.</li>
-            <li>Actualiza los archivos del directorio de GitHub en tu disco local con <code>git pull</code> en caso de que hayan cambios.</li>
-            <li>Haz los cambios que quieras, siempre dejando commits de cada uno. Recuerda: <code>git commit -m "Escribe el cambio que has hecho aquí"</code></li>
-            <li>Sube el fork a github con <code>git push origin main</code>(o a cualquier otra rama que hayas elegido)</li>
-            <li>En github, hazme un pull request. Vete a tu fork, a la pestaña "Pull requests" y al botón "New pull request"</li>
-            <li>Me llegará tu pull request, te lo aceptaré cuando pueda.</li>
-        </ol>
-    </section>
-    <section class="seccion_simple">
-        <p>Sección creada el <time datetime="2026-11-25">25/11/26</time></p>
-        <p id="actualizacion">Actualizado el <time datetime="2026-11-26">26/11/26</time></p>
-        <h2 class="titulo">Recomendaciones</h2>
+    <section class="seccion_simple"> <!--FIJADO: NO MOVER DE SITIO -->
+        <p>Sección creada el <time datetime="2026-12-02">02/12/26</time></p>
+        <h2 id="fijado">RECOMENDACIONES:</h2>
         <ul>
-            <li>Comprueba el estado del repositorio: <code>git status</code></li>
-            <li>Comprueba las diferencias que no se han guardado: <code>git diff</code></li>
-            <li>Asegurate de estar en la rama main con <code>git branch</code>. Si no, usa <code>git switch main</code></li>
-            <li>Mira la lista de cambios con <code>git log</code>, o con menos detalles: <code>git log --oneline</code></li>
-            <li>La primera vez que vayas a hacer un push, usa el parámetro -u para facilitar los siguientes pulls y pushes: <code>git push -u origin main</code></li>
-            <li>Cualquier otra recomendación que tengas añádela aquí :)</li>
+            <li>Sincroniza periodicamente tu fork (botón Sync Fork en GitHub)</li>
+            <li>Actualiza tu repositorio local con <code>git pull</code></li>
+            <li>Usa plantilla.html para crear tus páginas, no es obligatorio, tampoco lo es usar el mismo estilo (estilos.css)</li>
+        </ul>
+    </section>
+    <section class="seccion_simple"> <!--FIJADO: NO MOVER DE SITIO -->
+        <!--¿Tienes algún comando de git que te parezca esencial y que falta? Puedes añadirlo aquí. -->
+        <p>Sección creada el <time datetime="2026-12-02">02/12/26</time></p>
+        <h2 id="fijado">REPASO RÁPIDO:</h2>
+        <ul>
+            <li>Inicia git: <code>git init</code></li>
+            <li>Mira el estado del repositorio: <code>git status</code></li>
+            <li>Mira las ramas: <code>git branch</code></li>
+            <li>Añade un archivo: <code>git add TU_ARCHIVO</code></li>
+            <li>Añade un commmit: <code>git commit -m "feat: mi mensaje"</code></li>
+            <li>La rama "master" está obsoleta, si se crea con ese nombre cambiala a "main": <code>git branch -m main</code></li>
+            <li>Conecta el repositorio local con el remoto: <code>git remote add origin "url://de_tu_repositorio.git"</code></li>
+            <li>Ver directorios remotos asociados al local: <code>git remote -v</code></li>
+            <li>Descargar archivos del repositorio remoto: <code>git pull</code></li>
+            <li>Subir archivos al repositorio remoto: <code>git push -u origin main</code> donde "-u" solo se usa
+            la primera vez y "main" se reemplaza por la rama en la que estés</li>
+            <li>Crea una rama con: <code>git switch -c TU_RAMA</code></li>
+            <li>Cambia de rama con: <code>git switch TU_RAMA_DESTINO</code></li>
+            <li>Fusiona una rama con otra con: <code>git merge TU_RAMA_CON_CAMBIOS</code>. No te olvides de volver a la rama main o a la que quieras
+            modificar y aplicarle los cambios de TU_RAMA_CON_CAMBIOS</li>
+            <li>Mira los cambios que has hecho antes de hacer un commit con: <code>git diff</code></li>
+            <li>Mira el historial de commits con: <code>git log</code>. Añade <code>--oneline</code> para 
+            ver los commits en una linea, y <code>--graph</code> para verlos de forma gráfica.</li>
         </ul>
     </section>
     <address>
