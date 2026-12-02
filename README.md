@@ -16,3 +16,4 @@ Para ver cómo está quedando la página, accede a: https://pavel77gs.github.io/
 6. Haz los añadidos y cambios que quieras. No te olvides de hacer un commit en cada uno.
 7. Sube los cambios a GitHub con "git push -u origin main" (el -u es para configurarlo, se pone solo la primera vez que se use)
 8. En GitHub, creas un pull request. Lo envías, me llegará a mí y cuando pueda te lo acepto.
+Más información en la página "ayuda"
